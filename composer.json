@@ -1,0 +1,17 @@
+{
+    "name": "hp/askany",
+    "autoload": {
+        "psr-4": {
+            "Hp\\WpDeepseekAssistant\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "askem",
+            "email": "61382787+askany@users.noreply.github.com"
+        }
+    ],
+    "require": {
+        "smalot/pdfparser": "^2.12"
+    }
+}

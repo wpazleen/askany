@@ -1,0 +1,405 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2025-05-10 11:35+0600\n"
+"PO-Revision-Date: 2023-11-15 13:18+0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e;esc_html\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: assets\n"
+"X-Poedit-SearchPathExcluded-1: vendor\n"
+"X-Poedit-SearchPathExcluded-2: node_modules\n"
+"X-Poedit-SearchPathExcluded-3: react/node_modules\n"
+"X-Poedit-SearchPathExcluded-4: lib\n"
+"X-Poedit-SearchPathExcluded-5: .wordpress-org\n"
+"X-Poedit-SearchPathExcluded-6: .vscode\n"
+"X-Poedit-SearchPathExcluded-7: .github\n"
+"X-Poedit-SearchPathExcluded-8: .git\n"
+
+#: askany.php:179 askany.php:180
+msgid "Askany AI"
+msgstr ""
+
+#: askany.php:190 askany.php:191
+msgid "Settings"
+msgstr ""
+
+#: askany.php:199 askany.php:200
+msgid "PDF Import"
+msgstr ""
+
+#: askany.php:208 askany.php:209
+msgid "Content Index"
+msgstr ""
+
+#: askany.php:217 askany.php:218 templates/admin-chat-logs.php:8
+msgid "Chat Logs"
+msgstr ""
+
+#: askany.php:231
+msgid "You do not have permission to access this resource"
+msgstr ""
+
+#: askany.php:247 templates/admin-pdf-import.php:47
+msgid "File Name"
+msgstr ""
+
+#: askany.php:248 templates/admin-pdf-import.php:48
+msgid "Date Imported"
+msgstr ""
+
+#: askany.php:249 templates/admin-pdf-import.php:49
+msgid "Actions"
+msgstr ""
+
+#: askany.php:259 templates/admin-pdf-import.php:59
+msgid "Delete"
+msgstr ""
+
+#: askany.php:268 askany.php:458 templates/admin-pdf-import.php:42
+msgid "No PDF files have been imported yet."
+msgstr ""
+
+#: askany.php:284 askany.php:511 askany.php:914 askany.php:1215
+msgid "Security check failed"
+msgstr ""
+
+#: askany.php:290
+msgid "You do not have permission to delete files"
+msgstr ""
+
+#: askany.php:297
+msgid "Invalid PDF ID"
+msgstr ""
+
+#: askany.php:309
+msgid "PDF record not found"
+msgstr ""
+
+#: askany.php:320
+msgid "Failed to delete PDF from database"
+msgstr ""
+
+#: askany.php:333
+msgid "PDF deleted successfully"
+msgstr ""
+
+#: askany.php:334
+msgid "PDF record deleted, but file could not be removed from server"
+msgstr ""
+
+#: askany.php:358
+msgid "Settings saved successfully!"
+msgstr ""
+
+#: askany.php:457
+msgid "Are you sure you want to delete this PDF?"
+msgstr ""
+
+#: askany.php:494
+msgid "AI Assistant"
+msgstr ""
+
+#: askany.php:495
+msgid "Ask me anything about our site..."
+msgstr ""
+
+#: askany.php:518
+msgid "Query is empty."
+msgstr ""
+
+#: askany.php:543 askany.php:1492
+msgid "Failed to get response from DeepSeek API"
+msgstr ""
+
+#: askany.php:561 askany.php:1510
+msgid "No response method available"
+msgstr ""
+
+#: askany.php:920 askany.php:1056
+msgid "No file was uploaded"
+msgstr ""
+
+#: askany.php:933
+msgid "Invalid filename"
+msgstr ""
+
+#: askany.php:947
+msgid "Invalid file type. Only PDF files are allowed."
+msgstr ""
+
+#: askany.php:960
+msgid "Failed to create upload directory. Please check folder permissions."
+msgstr ""
+
+#: askany.php:978
+msgid "Invalid file format."
+msgstr ""
+
+#: askany.php:988
+msgid "No file uploaded."
+msgstr ""
+
+#: askany.php:1023
+msgid "Database error: "
+msgstr ""
+
+#: askany.php:1031
+msgid "PDF imported successfully"
+msgstr ""
+
+#: askany.php:1040
+msgid "Failed to save PDF data to database"
+msgstr ""
+
+#: askany.php:1050
+msgid "The uploaded file exceeds the upload_max_filesize directive in php.ini"
+msgstr ""
+
+#: askany.php:1052
+msgid "The uploaded file exceeds the MAX_FILE_SIZE directive in the HTML form"
+msgstr ""
+
+#: askany.php:1054
+msgid "The uploaded file was only partially uploaded"
+msgstr ""
+
+#: askany.php:1058
+msgid "Missing a temporary folder"
+msgstr ""
+
+#: askany.php:1060
+msgid "Failed to write file to disk"
+msgstr ""
+
+#: askany.php:1062
+msgid "A PHP extension stopped the file upload"
+msgstr ""
+
+#: askany.php:1064
+msgid "Unknown upload error"
+msgstr ""
+
+#: askany.php:1222
+msgid "Content indexing started in the background"
+msgstr ""
+
+#: askany.php:1468 askany.php:1520
+msgid "Query parameter is required"
+msgstr ""
+
+#: templates/admin-chat-logs.php:11
+msgid "No chat logs found."
+msgstr ""
+
+#: templates/admin-chat-logs.php:16
+msgid "Date"
+msgstr ""
+
+#: templates/admin-chat-logs.php:17
+msgid "Session ID"
+msgstr ""
+
+#: templates/admin-chat-logs.php:18
+msgid "User"
+msgstr ""
+
+#: templates/admin-chat-logs.php:19
+msgid "Query"
+msgstr ""
+
+#: templates/admin-chat-logs.php:20
+msgid "Response"
+msgstr ""
+
+#: templates/admin-chat-logs.php:27
+msgid "..."
+msgstr ""
+
+#: templates/admin-chat-logs.php:32
+msgid "Unknown"
+msgstr ""
+
+#: templates/admin-chat-logs.php:34
+msgid "Guest"
+msgstr ""
+
+#: templates/admin-content-index.php:8
+msgid "Content Index Management"
+msgstr ""
+
+#: templates/admin-content-index.php:11
+msgid "Content Statistics"
+msgstr ""
+
+#: templates/admin-content-index.php:16
+msgid "Posts Indexed"
+msgstr ""
+
+#: templates/admin-content-index.php:21
+msgid "Pages Indexed"
+msgstr ""
+
+#: templates/admin-content-index.php:26
+msgid "Products Indexed"
+msgstr ""
+
+#: templates/admin-content-index.php:31
+msgid "PDFs Indexed"
+msgstr ""
+
+#: templates/admin-content-index.php:37
+msgid "Index Management"
+msgstr ""
+
+#: templates/admin-content-index.php:38
+msgid "Rebuild the content index to ensure the chat assistant has access to the latest content."
+msgstr ""
+
+#: templates/admin-content-index.php:45
+msgid "Rebuild Content Index"
+msgstr ""
+
+#: templates/admin-content-index.php:54
+msgid "Note: Rebuilding the index may take some time depending on the amount of content on your site."
+msgstr ""
+
+#: templates/admin-pdf-import.php:13
+msgid "Import PDFs for Knowledge Base"
+msgstr ""
+
+#: templates/admin-pdf-import.php:16
+msgid "Upload PDF"
+msgstr ""
+
+#: templates/admin-pdf-import.php:17
+msgid "Upload PDF files containing questions and answers to enhance the chat assistant knowledge."
+msgstr ""
+
+#: templates/admin-pdf-import.php:28
+msgid "Upload and Process PDF"
+msgstr ""
+
+#: templates/admin-pdf-import.php:37
+msgid "Imported PDFs"
+msgstr ""
+
+#: templates/admin-settings.php:8
+msgid "Askany AI Assistant Settings"
+msgstr ""
+
+#: templates/admin-settings.php:15
+msgid "Enable DeepSeek API"
+msgstr ""
+
+#: templates/admin-settings.php:19
+msgid "Use DeepSeek API for chat responses"
+msgstr ""
+
+#: templates/admin-settings.php:25
+msgid "DeepSeek API Key"
+msgstr ""
+
+#: templates/admin-settings.php:28
+msgid "Enter your DeepSeek API key. Get one at deepseek.com"
+msgstr ""
+
+#: templates/admin-settings.php:33
+msgid "DeepSeek API URL"
+msgstr ""
+
+#: templates/admin-settings.php:36
+msgid "The DeepSeek API endpoint URL"
+msgstr ""
+
+#: templates/admin-settings.php:41
+msgid "Enable Fallback Mode"
+msgstr ""
+
+#: templates/admin-settings.php:45
+msgid "Use JavaScript-based content matching when DeepSeek API is unavailable"
+msgstr ""
+
+#: templates/admin-settings.php:56
+msgid "Shortcode Usage"
+msgstr ""
+
+#: templates/admin-settings.php:57
+msgid "Use the following shortcode to display the chat widget on any page or post:"
+msgstr ""
+
+#: templates/admin-settings.php:58
+msgid "[askany_chat]"
+msgstr ""
+
+#: templates/admin-settings.php:60
+msgid "Shortcode attributes:"
+msgstr ""
+
+#: templates/admin-settings.php:62
+msgid "title"
+msgstr ""
+
+#: templates/admin-settings.php:62
+msgid "Chat widget title (default: AI Assistant)"
+msgstr ""
+
+#: templates/admin-settings.php:63
+msgid "placeholder"
+msgstr ""
+
+#: templates/admin-settings.php:63
+msgid "Input placeholder text (default: Ask me anything about our site...)"
+msgstr ""
+
+#: templates/admin-settings.php:64
+msgid "position"
+msgstr ""
+
+#: templates/admin-settings.php:64
+msgid "Widget position: bottom-right, bottom-left, or inline (default: bottom-right)"
+msgstr ""
+
+#: templates/admin-settings.php:67
+msgid "Example:"
+msgstr ""
+
+#: templates/admin-settings.php:68
+msgid "[askany_chat title=\"Product Assistant\" placeholder=\"Ask about our products\" position=\"inline\"]"
+msgstr ""
+
+#: templates/frontend-widget.php:17
+msgid "1"
+msgstr ""
+
+#: templates/frontend-widget.php:40
+msgid "Online"
+msgstr ""
+
+#: templates/frontend-widget.php:71
+msgid "Suggested Questions:"
+msgstr ""
+
+#: templates/frontend-widget.php:73
+msgid "How can I track my order?"
+msgstr ""
+
+#: templates/frontend-widget.php:74
+msgid "What's your return policy?"
+msgstr ""
+
+#: templates/frontend-widget.php:75
+msgid "Do you have any discount codes?"
+msgstr ""
+
+#: templates/frontend-widget.php:122
+msgid "Powered by Ask Any"
+msgstr ""
